@@ -1,0 +1,86 @@
+{
+  "site": {
+    "title": "剑网三工具阁",
+    "domain": "jx3.1441563.xyz",
+    "repoUrl": "https://github.com/WoodsmanG/jx3-hub",
+    "updatedAt": "2026-12-10"
+  },
+  "tools": [
+    {
+      "id": "arena-clipper",
+      "name": "竞技场快速剪辑器",
+      "enName": "ArenaClipper",
+      "subtitle": "自动剔除排队与过图等待画面，名剑大会录屏一键精剪",
+      "category": "录屏剪辑",
+      "tags": ["名剑大会", "自动剪辑", "OCR识别", "单文件便携"],
+      "status": "released",
+      "featured": true,
+      "type": "download",
+      "platform": "Windows 10/11 x64",
+      "version": "v1.0",
+      "updatedAt": "2026-12-10",
+      "fileSize": "3.03 MB",
+      "fileName": "竞技场快速剪辑器.exe",
+      "sha256": "F74B0B764803B7588F8BDFBB4013413ED1CEABDA5F1CBB8915922156349094E5",
+      "downloadUrl": "/downloads/ArenaClipper.exe",
+      "mirrorUrl": "https://github.com/WoodsmanG/jx3-hub/releases/download/arena-clipper-v1.0/ArenaClipper.exe",
+      "screenshot": "/assets/arena-clipper-ui.jpg",
+      "summary": "专为剑网3竞技场录屏打造的 Windows 本地智能剪辑工具。内置 Windows 原生 OCR 识别右上角 8 张竞技场地图名称，自动裁剪排队等待与非实战片段，支持多视频拖放批量处理与 B 站投稿编码一键导出。",
+      "highlights": [
+        {
+          "title": "8 张竞技场地图免模板识别",
+          "desc": "采用智能融合方案（Windows 原生 OCR 识别右上角地图名 + 可选过图背景校验），下载即用，无需手工截模板。"
+        },
+        {
+          "title": "四档导出编码可选",
+          "desc": "默认「B站投稿」（1080P 60帧约 10M 码率，优先显卡硬编），并支持 CPU 精确、硬件加速与极速无损。"
+        },
+        {
+          "title": "3 MB 绿色单文件便携版",
+          "desc": "内置精简版 FFmpeg 8.1.4，优先调用系统 PATH 完整 FFmpeg，退出自动清理临时解压目录。"
+        },
+        {
+          "title": "拖放批量剪辑不覆盖原片",
+          "desc": "支持 MP4 / MKV / MOV，成片保存至原视频同目录并命名为「原名 - 剪辑.mp4」，重名自动递增编号。"
+        }
+      ],
+      "supportedMaps": [
+        "藏剑武库",
+        "乐山大佛窟",
+        "天山碎冰谷",
+        "华山之巅",
+        "青竹书院",
+        "试剑台",
+        "墟海之眼",
+        "红叶泽"
+      ],
+      "steps": [
+        "下载「竞技场快速剪辑器.exe」到本地任意目录，直接双击运行（无需安装，也可直接把视频拖到 exe 图标上打开）。",
+        "将一个或多个 MP4 / MKV / MOV 竞技场录屏拖入主窗口，或点击拖放区域选择文件。",
+        "按需选择导出编码（推荐默认「B站投稿」），点击「开始剪辑」。",
+        "等待处理完成，成片将自动输出到原录屏同目录（原名 - 剪辑.mp4）。"
+      ],
+      "notes": [
+        "本工具完全在本地离线运行，不会上传任何录屏或系统文件。",
+        "由于个人开源/自研工具未购买商业代码签名证书，首次运行若触发 Windows SmartScreen 提示，点击「更多信息」→「仍要运行」即可，可通过下方 SHA-256 校验文件完整性。"
+      ]
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "PVP 配装与伤害计算",
+      "category": "竞技场 PVP",
+      "desc": "后续将逐步整合剑网3 PVP 配装对比、属性收益与常用小工具入口。"
+    },
+    {
+      "title": "角色键位与配置迁移",
+      "category": "键位配置",
+      "desc": "跨角色快速同步键位模板与界面配置，减少小号和赛季换号折腾。"
+    },
+    {
+      "title": "更多日常效率小工具",
+      "category": "实用效率",
+      "desc": "持续收录自研与整理的高频实用工具，统一在此页面发布与更新。"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>剑网三工具阁 · JX3 效率工具合集 | jx3.1441563.xyz</title>
+  <meta name="description" content="剑网三玩家自研实用工具合集：名剑大会竞技场快速剪辑器等轻量离线工具下载与在线入口，持续更新收录。" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-layer" aria-hidden="true">
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/favicon.svg" alt="" width="36" height="36" />
+        <div class="brand-text">
+          <span class="brand-name">剑网三工具阁</span>
+          <span class="brand-domain">jx3.1441563.xyz</span>
+        </div>
+      </a>
+
+      <nav class="nav-actions" aria-label="主导航">
+        <a class="nav-link" href="#tools">工具列表</a>
+        <a class="nav-link" href="#roadmap">后续计划</a>
+        <a class="nav-link" href="https://github.com/WoodsmanG/jx3-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换浅色或深色主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>剑网3 · 轻量实用工具聚合主页</span>
+          </div>
+          <h1 class="hero-title">江湖利器，<span>开箱即用</span></h1>
+          <p class="hero-desc">
+            聚合面向剑网三玩家的自研桌面小工具与常用效率入口。专注解决录屏剪辑、竞技场与日常游玩中的重复操作——轻量、干净、免繁琐配置，持续更新收录。
+          </p>
+
+          <div class="hero-stats" id="heroStats">
+            <div class="stat-item">
+              <span class="stat-value" id="statToolCount">1</span>
+              <span class="stat-label">已发布工具</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value">100% 本地</span>
+              <span class="stat-label">离线运行无广告</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-value" id="statUpdated">2026-12-10</span>
+              <span class="stat-label">最近更新</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-seal" aria-hidden="true">
+          <div class="seal-frame">
+            <span class="seal-char">剑</span>
+            <span class="seal-char">三</span>
+            <span class="seal-sub">工具阁</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="container">
+        <div class="toolbar">
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="工具分类"></div>
+          <div class="search-box">
+            <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="搜索工具名、功能或标签..." autocomplete="off" />
+          </div>
+        </div>
+
+        <div id="featuredContainer" class="featured-wrap"></div>
+        <div id="toolsGrid" class="tools-grid"></div>
+        <div id="emptyState" class="empty-state" hidden>
+          <p>没有找到匹配的工具，试试切换分类或清空搜索关键词。</p>
+          <button class="btn btn-secondary" id="resetFilterBtn" type="button">查看全部工具</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-roadmap" id="roadmap">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">持续扩充</span>
+            <h2 class="section-title">后续收录方向</h2>
+          </div>
+          <p class="section-subtitle">本站采用配置化工具目录，新工具会直接同步到上方列表。</p>
+        </div>
+        <div id="roadmapGrid" class="roadmap-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">剑网三工具阁 · jx3.1441563.xyz</span>
+        <span class="footer-note">玩家个人维护的非官方辅助工具站点，与西山居及《剑网3》官方无隶属关系。</span>
+      </div>
+      <div class="footer-right">
+        <a href="https://github.com/WoodsmanG/jx3-hub" target="_blank" rel="noopener noreferrer">GitHub 源码与发布页</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tool Detail Modal -->
+  <div class="modal-backdrop" id="detailModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div class="modal-eyebrow" id="modalCategory"></div>
+          <h2 class="modal-title" id="modalTitle"></h2>
+        </div>
+        <button class="modal-close" id="modalClose" type="button" aria-label="关闭窗口">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

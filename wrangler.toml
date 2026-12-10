@@ -1,0 +1,9 @@
+name = "jx3-hub"
+compatibility_date = "2026-12-10"
+workers_dev = true
+routes = [{ pattern = "jx3.1441563.xyz", custom_domain = true }]
+
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
