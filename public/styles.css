@@ -330,6 +330,13 @@ input {
   user-select: none;
 }
 
+[data-theme="light"] .seal-frame {
+  background:
+    linear-gradient(155deg, rgba(31, 127, 115, 0.08), rgba(255, 255, 255, 0.92)),
+    var(--bg-elev);
+  border-color: rgba(169, 123, 37, 0.45);
+}
+
 .seal-frame::after {
   content: "";
   position: absolute;
@@ -971,8 +978,14 @@ input {
 .modal-body {
   padding: 20px 24px 24px;
   overflow-y: auto;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 20px;
+}
+
+.modal-section,
+.modal-screenshot {
+  flex-shrink: 0;
 }
 
 .modal-section h4 {
@@ -1024,6 +1037,12 @@ input {
   border-radius: var(--radius-md);
   border: 1px solid var(--border);
   overflow: hidden;
+  background: var(--bg);
+}
+
+.modal-screenshot img {
+  width: 100%;
+  height: auto;
 }
 
 /* Toast */
