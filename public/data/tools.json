@@ -1,15 +1,80 @@
 {
-  "title": "剑网三工具",
-  "tools": [
+  "brand": {
+    "name": "华山剑与江南剑",
+    "logo": "/assets/brand-logo.webp",
+    "subtitle": "剑网三工具",
+    "xhsLabel": "小红书：华山剑与江南剑",
+    "xhsUrl": "https://www.xiaohongshu.com/user/profile/684ef59d000000001e00a82c"
+  },
+  "sections": [
     {
-      "id": "arena-clipper",
-      "name": "竞技场快速剪辑器",
-      "image": "/assets/arena-clipper-ui.jpg",
-      "desc": "自动识别剑网3竞技场录屏并剔除排队等待画面，一键导出实战片段。",
-      "type": "download",
-      "url": "/downloads/ArenaClipper.exe",
-      "fileName": "竞技场快速剪辑器.exe",
-      "actionLabel": "下载"
+      "id": "tools",
+      "title": "工具",
+      "items": [
+        {
+          "id": "arena-clipper",
+          "name": "竞技场快速剪辑器",
+          "image": "/assets/icon-arena-clipper.png",
+          "desc": "一键剪掉录屏中排队等待的部分，只保留对局。支持压缩为B站画质，加速上传。",
+          "updatedAt": "2026-12-11",
+          "size": "3.31 MB",
+          "type": "download",
+          "url": "/downloads/ArenaClipper.exe",
+          "fileName": "竞技场快速剪辑器.exe",
+          "actionLabel": "下载"
+        },
+        {
+          "id": "pvp-gear",
+          "name": "莫问/剑纯/气纯配装器",
+          "image": "/assets/icon-pvp-gear.png",
+          "desc": "真正实用的PVP配装器+伤害计算器，简洁高效。可计算不同配装和奇穴下技能或连招的对玩家伤害，计算最优五彩石、附魔，规划装备升级，寻找损失最少伤害的加速装更迭路线。",
+          "updatedAt": "2026-12-02",
+          "size": "在线网页",
+          "type": "web",
+          "url": "https://pvp.1441563.xyz/",
+          "actionLabel": "打开"
+        },
+        {
+          "id": "mowen-trainer",
+          "name": "莫问dot训练器",
+          "image": "/assets/icon-mowen-trainer.png",
+          "desc": "琴流莫问3目标伤害基本功训练。不来打个榜吗？",
+          "updatedAt": "2026-12-02",
+          "size": "在线网页",
+          "type": "web",
+          "url": "https://pvp.1441563.xyz/mowen-trainer",
+          "actionLabel": "打开"
+        },
+        {
+          "id": "key-transfer",
+          "name": "剑网3快速改键",
+          "image": "/assets/icon-key-transfer.png",
+          "desc": "通过转移文件一键改键，附带精确的战阶计算器和密码本功能。",
+          "updatedAt": "2026-11-26",
+          "size": "14.36 MB",
+          "type": "download",
+          "url": "/downloads/JX3KeyTransfer.exe",
+          "fileName": "剑网3快速改键.exe",
+          "actionLabel": "下载"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "title": "小游戏",
+      "items": [
+        {
+          "id": "punt-hj",
+          "name": "花间阵击退模拟器",
+          "image": "/assets/icon-punt-hj.png",
+          "desc": "来看看你能不能踢动开阵花间吧！",
+          "updatedAt": "2026-11-17",
+          "size": "在线网页",
+          "type": "web",
+          "url": "https://game.1441563.xyz/PuntHJ",
+          "actionLabel": "开始"
+        }
+      ]
     }
   ]
 }

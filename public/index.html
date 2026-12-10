@@ -3,15 +3,27 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>剑网三工具</title>
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <title>华山剑与江南剑 · 剑网三工具</title>
+  <link rel="icon" type="image/webp" href="/assets/brand-logo.webp" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <main class="page">
-    <h1 class="site-title" id="siteTitle">剑网三工具</h1>
-    <ul class="tool-list" id="toolList"></ul>
-  </main>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="wordmark" href="/">
+        <img class="brand-logo" id="brandLogo" src="/assets/brand-logo.webp" alt="华山剑与江南剑 Logo" width="38" height="38" />
+        <span class="brand-name" id="brandName">华山剑与江南剑</span>
+        <span class="brand-sep" aria-hidden="true">·</span>
+        <span class="brand-sub" id="brandSub">剑网三工具</span>
+      </a>
+      <a class="xhs-link" id="xhsLink" href="https://www.xiaohongshu.com/user/profile/684ef59d000000001e00a82c" target="_blank" rel="noopener noreferrer">
+        <span class="xhs-dot" aria-hidden="true"></span>
+        <span id="xhsLabel">小红书：华山剑与江南剑</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="page" id="sectionsContainer"></main>
 
   <script src="/app.js" defer></script>
 </body>
