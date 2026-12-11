@@ -50,10 +50,10 @@
           "name": "剑网3快速改键",
           "image": "/assets/icon-key-transfer.png",
           "desc": "通过转移文件一键改键，附带精确的战阶计算器和密码本功能。",
-          "updatedAt": "2026-11-26",
-          "size": "14.36 MB",
+          "updatedAt": "2026-12-11",
+          "size": "0.40 MB",
           "type": "download",
-          "url": "/downloads/JX3KeyTransfer.exe",
+          "url": "/downloads/JX3KeyTransfer.exe?v=0d5f79f3",
           "fileName": "剑网3快速改键.exe",
           "actionLabel": "下载"
         }
