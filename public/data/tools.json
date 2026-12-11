@@ -13,14 +13,14 @@
       "items": [
         {
           "id": "arena-clipper",
-          "name": "竞技场快速剪辑器",
+          "name": "竞技场智能剪辑",
           "image": "/assets/icon-arena-clipper.png",
-          "desc": "一键剪掉录屏中排队等待的部分，只保留对局。支持压缩为B站画质，加速上传。",
+          "desc": "一键剪掉录屏中排队等待的部分，只保留对局。支持压缩为B站画质，加速上传。\n实测2小时50分钟、18GB的显卡直出录屏可在1分30秒左右完成剪辑，共剪掉55分钟。",
           "updatedAt": "2026-12-11",
-          "size": "3.31 MB",
+          "size": "3.35 MB",
           "type": "download",
           "url": "/downloads/ArenaClipper.exe",
-          "fileName": "竞技场快速剪辑器.exe",
+          "fileName": "竞技场智能剪辑.exe",
           "actionLabel": "下载"
         },
         {
