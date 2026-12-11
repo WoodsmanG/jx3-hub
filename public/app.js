@@ -15,8 +15,14 @@
       .replaceAll("'", "&#39;");
   }
 
-  function renderItem(item) {
+  function renderItem(item, showTypeIcon) {
     const isDownload = item.type !== "web";
+    const iconPath = isDownload
+      ? '<path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4" />'
+      : '<circle cx="12" cy="12" r="9" /><ellipse cx="12" cy="12" rx="4" ry="9" /><path d="M3 12h18" />';
+    const typeIcon = showTypeIcon
+      ? `<svg class="tool-type-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${iconPath}</svg>`
+      : "";
     const label = item.actionLabel || (isDownload ? "下载" : "打开");
     const linkAttrs = isDownload
       ? `href="${escapeHtml(item.url)}" download="${escapeHtml(item.fileName || "")}"`
@@ -33,7 +39,7 @@
     return `
       <li class="tool-row">
         <img class="tool-thumb" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" width="64" height="64" loading="lazy" />
-        <h2 class="tool-name">${escapeHtml(item.name)}</h2>
+        <h2 class="tool-name">${typeIcon}<span>${escapeHtml(item.name)}</span></h2>
         <p class="tool-desc">${escapeHtml(item.desc)}</p>
         <div class="tool-meta">${metaParts.join("")}</div>
         <a class="tool-link" ${linkAttrs}>${escapeHtml(label)}</a>
@@ -46,7 +52,7 @@
       <section class="group" id="${escapeHtml(section.id)}">
         <h1 class="section-title">${escapeHtml(section.title)}</h1>
         <ul class="tool-list">
-          ${(section.items || []).map(renderItem).join("")}
+          ${(section.items || []).map(item => renderItem(item, section.id === "tools")).join("")}
         </ul>
       </section>
     `;
