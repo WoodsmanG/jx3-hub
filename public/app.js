@@ -39,10 +39,10 @@
     return `
       <li class="tool-row">
         <img class="tool-thumb" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)}" width="64" height="64" loading="lazy" />
-        <h2 class="tool-name">${typeIcon}<span>${escapeHtml(item.name)}</span></h2>
+        <h2 class="tool-name">${escapeHtml(item.name)}</h2>
         <p class="tool-desc">${escapeHtml(item.desc)}</p>
         <div class="tool-meta">${metaParts.join("")}</div>
-        <a class="tool-link" ${linkAttrs}>${escapeHtml(label)}</a>
+        <a class="tool-link" ${linkAttrs}>${typeIcon}${escapeHtml(label)}</a>
       </li>
     `;
   }
