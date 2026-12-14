@@ -49,12 +49,24 @@
           "id": "arena-clipper",
           "name": "竞技场智能剪辑",
           "image": "/assets/icon-arena-clipper.png",
-          "desc": "自动剪掉组排、单排的等待画面和最后一场返回排队地图后的片尾。支持九张竞技场地图，可选极速无损直切或 B 站投稿压缩。",
+          "desc": "自动剪掉组排、单排的等待画面和最后一场返回排队地图后的片尾。可选极速无损直切或 B 站投稿压缩。",
           "updatedAt": "2026-12-13",
           "size": "3.36 MB",
           "type": "download",
           "url": "/downloads/ArenaClipper.exe?v=c6905f9a",
           "fileName": "竞技场智能剪辑.exe",
+          "actionLabel": "下载"
+        },
+        {
+          "id": "chat-exporter",
+          "name": "茗伊聊天记录导出器",
+          "image": "/assets/icon-chat-exporter.png",
+          "desc": "紧急备份2026.12.14日因插件改版而被强制打码的茗伊聊天记录文件。",
+          "updatedAt": "2026-12-14",
+          "size": "10.78 MB",
+          "type": "download",
+          "url": "/downloads/MYChatExporter.exe?v=5f3a9d24",
+          "fileName": "茗伊聊天记录导出器.exe",
           "actionLabel": "下载"
         }
       ]
