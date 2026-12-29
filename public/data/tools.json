@@ -49,7 +49,7 @@
           "id": "arena-clipper",
           "name": "竞技场智能剪辑",
           "image": "/assets/icon-arena-clipper.png",
-          "desc": "自动剪掉组排、单排的等待画面和最后一场返回排队地图后的片尾。可选极速无损直切或 B 站投稿压缩。",
+          "desc": "自动剪掉排队等待画面和最后一场返回排队地图后的片尾。可选极速无损直切或 B 站投稿压缩。注意：未对速度较快的组排进行优化，建议仅在散排录屏使用以保证效果。",
           "updatedAt": "2026-12-13",
           "size": "3.36 MB",
           "type": "download",
@@ -67,6 +67,18 @@
           "type": "download",
           "url": "/downloads/MYChatExporter.exe?v=5f3a9d24",
           "fileName": "茗伊聊天记录导出器.exe",
+          "actionLabel": "下载"
+        },
+        {
+          "id": "wbl-assistant",
+          "name": "万宝楼助手",
+          "image": "/assets/icon-wbl.svg",
+          "desc": "万宝楼实用插件，可标记并统计心愿外观、统计校服数量、屏蔽不感兴趣的外观和角色等，并对界面进行了部分优化。",
+          "updatedAt": "2026-12-29",
+          "size": "185 KB",
+          "type": "download",
+          "url": "/downloads/WBLAssistant-1.2.1.zip",
+          "fileName": "万宝楼助手-1.2.1.zip",
           "actionLabel": "下载"
         }
       ]

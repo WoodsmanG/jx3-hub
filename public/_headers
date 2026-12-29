@@ -15,3 +15,8 @@
 
 /data/*
   Cache-Control: public, max-age=300
+
+/downloads/WBLAssistant-1.2.1.zip
+  Content-Type: application/zip
+  Content-Disposition: attachment; filename="WBLAssistant-1.2.1.zip"; filename*=UTF-8''%E4%B8%87%E5%AE%9D%E6%A5%BC%E5%8A%A9%E6%89%8B-1.2.1.zip
+  Cache-Control: public, max-age=86400
